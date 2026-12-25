@@ -488,3 +488,7 @@ You may add Your own copyright statement to Your modifications and may provide a
 
 END OF TERMS AND CONDITIONS
 
+Breeze-ASR-26（電腦版的台語聽打）
+MediaTek Research，Apache-2.0  https://huggingface.co/MediaTek-Research/Breeze-ASR-26
+CTranslate2 int8 轉檔：phate334，Apache-2.0  https://huggingface.co/phate334/Breeze-ASR-26-int8-CT2
+執行引擎：faster-whisper、CTranslate2（MIT）

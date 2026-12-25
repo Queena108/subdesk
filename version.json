@@ -1,10 +1,10 @@
 {
- "version": "1.9.1",
- "url": "https://queena108.github.io/subdesk/subdesk-1.9.1.zip",
- "sha256": "0cfaaee5d9a676f9bdd15707ee9e79853da388a79f7d19cc766fb18b14ae5df0",
- "file": "subdesk-1.9.1.zip",
- "size": 901728,
+ "version": "1.9.2",
+ "url": "https://queena108.github.io/subdesk/subdesk-1.9.2.zip",
+ "sha256": "b6e7d8f464a4098b6fda067b40ee7e0334e548b11063521d5a4a66b16141ed2a",
+ "file": "subdesk-1.9.2.zip",
+ "size": 931007,
  "notes": [
-  "台語和口音很重的影片，精準模式聽到的內容不會再被丟掉"
+  "可以選「台語」了，會直接寫成國語字幕。第一次會另外下載約 1.6 GB"
  ]
 }
